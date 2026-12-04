@@ -9,6 +9,15 @@ import StoryBlock from "@/components/StoryBlock";
 import ComingSoon from "@/components/ComingSoon";
 import Classifieds from "@/components/Classifieds";
 
+// The "Also in this edition" column shows a few stories; the rest are in the archive.
+const ALSO_INSIDE_MAX = 4;
+
+function rowsOfThree<T>(items: T[]) {
+  const rows: T[][] = [];
+  for (let i = 0; i < items.length; i += 3) rows.push(items.slice(i, i + 3));
+  return rows;
+}
+
 function firstParagraphs(html: string, n: number) {
   return (html.match(/<p>[\s\S]*?<\/p>/g) ?? []).slice(0, n).join("");
 }
@@ -101,7 +110,7 @@ export default async function FrontPage() {
 
         <section className={`span-4 ${others[1] ? "" : "first"}`} aria-labelledby="also-title">
           <span id="also-title" className="label">Also in this edition</span>
-          {alsoInside.map((t) => (
+          {alsoInside.slice(0, ALSO_INSIDE_MAX).map((t) => (
             <article key={t.href} className="story small" style={{ paddingBottom: "0.6rem", marginBottom: "0.6rem", borderBottom: "1px dotted rgba(28,26,22,.5)" }}>
               <h3><Link href={t.href}>{t.title}</Link></h3>
               <p className="teaser" style={{ margin: 0 }}>
@@ -110,6 +119,12 @@ export default async function FrontPage() {
               </p>
             </article>
           ))}
+          {alsoInside.length > ALSO_INSIDE_MAX && (
+            <p className="editor-note" style={{ fontSize: "0.95rem", margin: 0 }}>
+              And {alsoInside.length - ALSO_INSIDE_MAX} more stories inside.{" "}
+              <Link href="/archive/" className="continued">See the full index</Link>
+            </p>
+          )}
         </section>
 
         <aside className="span-3 last">
@@ -127,19 +142,22 @@ export default async function FrontPage() {
 
       {others.length > 2 && (
         <>
-          <hr className="rule" />
-          <div className="front-grid">
-            {others.slice(2).map((o, i, extra) => {
-              // One extra sector gets a full-width row; two share it; three or more go three across.
-              const span = extra.length === 1 ? 12 : extra.length === 2 ? 6 : 4;
-              const perRow = 12 / span;
-              return (
-                <div key={o.sector.slug} className={`span-${span} ${i % perRow === 0 ? "first" : ""} ${i % perRow === perRow - 1 ? "last" : ""}`}>
-                  <StoryBlock {...o} page={pages.get(o.topic.href)!} size={span === 12 ? "wide" : "small"} ratio="wide" />
+          {/* Extra sectors go three to a row. A short last row stretches: two share it, one gets it all. */}
+          {rowsOfThree(others.slice(2)).map((row, r) => {
+            const span = 12 / row.length;
+            return (
+              <div key={r}>
+                <hr className="rule" />
+                <div className="front-grid">
+                  {row.map((o, i) => (
+                    <div key={o.sector.slug} className={`span-${span} ${i === 0 ? "first" : ""} ${i === row.length - 1 ? "last" : ""}`}>
+                      <StoryBlock {...o} page={pages.get(o.topic.href)!} size={span === 12 ? "wide" : "small"} ratio="wide" />
+                    </div>
+                  ))}
                 </div>
-              );
-            })}
-          </div>
+              </div>
+            );
+          })}
         </>
       )}
 

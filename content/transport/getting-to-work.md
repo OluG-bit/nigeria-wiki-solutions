@@ -18,13 +18,13 @@ image:
     sourceUrl: 'https://unsplash.com/?utm_source=nigeria_wiki_solutions&utm_medium=referral'
 solutions:
   - title: Feed the trains
-    body: 'The Lagos Blue Line carried about 3.5 million passengers in 2025, around 15,000 a day, far below what it was built for [verify]. A train is only useful if you can reach the station. Buses, keke and safe walkways that link estates and markets to every station, timed to meet the trains, would fill them.'
+    body: 'The Lagos Blue Line carried about 3.5 million passengers in 2025, around 15,000 a day, far below what it was built for. A train is only useful if you can reach the station. Buses, keke and safe walkways that link estates and markets to every station, timed to meet the trains, would fill them.'
   - title: One card for every ride
     body: 'Lagos already uses the Cowry card across BRT buses, trains and some ferries. Extending one card and one fare system to all public transport, with discounts for transfers, makes it cheaper and simpler to leave the car or danfo behind.'
   - title: Give buses their own road
-    body: 'Lagos opened one of Africa''s first bus rapid transit lanes in 2008 [verify]. A bus in its own lane, kept clear of cars, moves many more people than the cars beside it. More BRT corridors, enforced properly, would speed up commutes in Lagos, Abuja, Kano and Port Harcourt.'
+    body: 'Lagos opened one of Africa''s first bus rapid transit lanes in 2008. A bus in its own lane, kept clear of cars, moves many more people than the cars beside it. More BRT corridors, enforced properly, would speed up commutes in Lagos, Abuja, Kano and Port Harcourt.'
   - title: Cheaper fuel for buses
-    body: 'Since petrol subsidy was removed in 2023, fares have risen sharply. Converting buses and taxis to compressed natural gas (CNG), which Nigeria has in abundance, can cut running costs. The Presidential CNG Initiative supports conversion centres and gas buses [verify], but needs more filling stations to work at scale.'
+    body: 'Since petrol subsidy was removed in 2023, fares have risen sharply. Converting buses and taxis to compressed natural gas (CNG), which Nigeria has in abundance, can cut running costs. The Presidential CNG Initiative supports conversion centres and gas buses, but needs more filling stations to work at scale.'
   - title: Use the water
     body: 'Lagos is a city of lagoons and creeks. Safe, regular ferries with life jackets for every passenger can carry commuters from Ikorodu, Badagry and the islands without touching the roads.'
 actions:
@@ -45,7 +45,7 @@ sources:
 
 Ask anyone who lives in Ikorodu, Ojo or Agbado and works on the Island how long their journey takes. Two hours each way is ordinary. Three is common. Many leave home before five in the morning to beat the traffic.
 
-Since petrol subsidy was removed in May 2023, the cost has climbed too. Bus fares on many routes doubled within weeks [verify], and they have kept rising since. For a worker on a modest salary, transport can swallow a large share of the month's pay.
+Since petrol subsidy was removed in May 2023, the cost has climbed too. Bus fares on many routes nearly doubled within weeks, and they have kept rising since. For a worker on a modest salary, transport can swallow a large share of the month's pay.
 
 The problem is not only Lagos. Abuja commuters from Nyanya and Kubwa, and workers in Port Harcourt, Kano and Ibadan, tell the same story of long queues at bus stops and roads choked with cars carrying one person each.
 
@@ -53,4 +53,4 @@ The problem is not only Lagos. Abuja commuters from Nyanya and Kubwa, and worker
 
 The roads cannot simply be widened forever. Every city that has tamed its traffic did it by moving more people in fewer vehicles: trains, buses in their own lanes, and boats where there is water.
 
-Nigeria has started. Lagos opened the Blue Line in 2023 and the Red Line, from Agbado to Oyingbo, after it [verify]. BRT buses already run on dedicated lanes. These systems are still far from carrying the numbers they were built for, mostly because getting to and from them is hard. That is the easiest part to fix.
+Nigeria has started. Lagos opened the Blue Line in 2023 and the Red Line, from Agbado to Oyingbo, in 2024. BRT buses already run on dedicated lanes. These systems are still far from carrying the numbers they were built for, mostly because getting to and from them is hard. That is the easiest part to fix.

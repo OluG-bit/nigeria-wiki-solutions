@@ -24,7 +24,7 @@ solutions:
   - title: Respect technical and vocational education
     body: 'Welders, electricians, plumbers and solar installers are in high demand and often earn more than office workers. Reviving technical colleges, and ending the old prejudice against them, would give many young people a faster route to income.'
   - title: 'Certify skills, not just schooling'
-    body: 'The Nigerian Skills Qualification framework lets workers prove what they can do, whether they learned it in school or in a workshop [verify]. A roadside mechanic with ten years of experience should be able to show a certificate that says so.'
+    body: 'The Nigerian Skills Qualification framework lets workers prove what they can do, whether they learned it in school or in a workshop. A roadside mechanic with ten years of experience should be able to show a certificate that says so.'
 actions:
   - 'If you run a business, offer a paid internship or a proper SIWES placement with a real task.'
   - 'Students, use free online courses and practise on real projects. Build something you can show.'
@@ -39,7 +39,7 @@ sources:
     url: 'https://nuc.edu.ng'
 ---
 
-Every year Nigerian universities and polytechnics turn out hundreds of thousands of graduates [verify]. Every year, employers in Lagos, Abuja and Port Harcourt complain that they cannot find people who can do the work.
+Every year Nigerian universities and polytechnics turn out hundreds of thousands of graduates. Every year, employers in Lagos, Abuja and Port Harcourt complain that they cannot find people who can do the work.
 
 Talk to a hiring manager and the list is familiar. Graduates who cannot write a clear email. Engineers who have never touched the machines they studied. Accountants who have not used the software every firm uses.
 

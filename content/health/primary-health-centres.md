@@ -18,7 +18,7 @@ image:
     sourceUrl: 'https://unsplash.com/?utm_source=nigeria_wiki_solutions&utm_medium=referral'
 solutions:
   - title: 'Pay the health fund in full, straight to the clinic'
-    body: 'The National Health Act 2014 set aside not less than one percent of the federal Consolidated Revenue Fund for the Basic Health Care Provision Fund. Yearly allocations have often fallen short of that one percent [verify]. Paying it in full, on time, and sending a share directly into each clinic''s own account lets the officer in charge buy drugs and fix a broken tap without waiting for Abuja.'
+    body: 'The National Health Act 2014 set aside not less than one percent of the federal Consolidated Revenue Fund for the Basic Health Care Provision Fund. Yearly allocations have often fallen short of that one percent. Paying it in full, on time, and sending a share directly into each clinic''s own account lets the officer in charge buy drugs and fix a broken tap without waiting for Abuja.'
   - title: Let the community hold the keys
     body: 'Every ward is meant to have a Ward Development Committee made up of local people who help run the clinic. Where these committees meet, check opening hours and sign off on spending, staff turn up and money is harder to steal. They cost almost nothing to run.'
   - title: Light and water before anything else
@@ -26,7 +26,7 @@ solutions:
   - title: Train and keep local health workers
     body: 'Community health extension workers (CHEWs) can handle most common illnesses, immunisation and normal deliveries. Training young people from the same community, and posting them home with housing and fair pay, keeps clinics staffed in places doctors will not go.'
   - title: Health insurance that covers the poor
-    body: 'The National Health Insurance Authority Act 2022 made health insurance compulsory and created a Vulnerable Group Fund to cover pregnant women, children under five, older people and the very poor [verify]. States must run their own schemes. When the poor are enrolled, clinics are paid for each patient they see, and they have a reason to stay open.'
+    body: 'The National Health Insurance Authority Act 2022 made health insurance compulsory and created a Vulnerable Group Fund to cover pregnant women, children under five, older people and the very poor, though the fund has been slow to receive money. States must run their own schemes. When the poor are enrolled, clinics are paid for each patient they see, and they have a reason to stay open.'
 actions:
   - 'Find your nearest primary health centre and use it for immunisation, antenatal care and minor illness. A clinic that is used is harder to neglect.'
   - 'Ask your ward councillor when the Ward Development Committee meets, and attend.'
@@ -42,15 +42,15 @@ sources:
     url: 'https://nigeriahealthwatch.com'
 ---
 
-Nigeria has somewhere between 27,000 and 35,000 primary health centres, depending on whose list you read [verify]. They are supposed to be the backbone of the health system: the place where children are vaccinated, mothers deliver safely, and malaria is treated before it becomes deadly.
+Nigeria has somewhere between 27,000 and 35,000 primary health centres, depending on whose list you read. They are supposed to be the backbone of the health system: the place where children are vaccinated, mothers deliver safely, and malaria is treated before it becomes deadly.
 
-How many actually work is a matter of dispute. Early in 2026, the National Primary Health Care Development Agency said just over half were functional [verify]. Family doctors put the number of fully functional centres at about one in five [verify]. Even the hopeful figure leaves thousands of communities with a clinic that cannot help them.
+How many actually work is a matter of dispute. Early in 2026, the National Primary Health Care Development Agency said just over half were functional. Family doctors put the number of fully functional centres at about one in five. Even the hopeful figure leaves thousands of communities with a clinic that cannot help them.
 
 ### What goes wrong
 
 Visit a struggling centre and the story is usually the same. The nurse lives in the city and comes twice a week. The drug cupboard is empty because money meant for supplies never arrived. There is no electricity, so vaccines cannot be stored, and no running water, so a safe delivery is a matter of luck.
 
-When the clinic fails, people do one of two things. They travel to a general hospital far away, at great cost, or they go to a chemist or a traditional healer and hope for the best. Most Nigerians still pay for health care from their own pockets [verify].
+When the clinic fails, people do one of two things. They travel to a general hospital far away, at great cost, or they go to a chemist or a traditional healer and hope for the best. Most Nigerians still pay for health care from their own pockets.
 
 ### The money is already in the law
 

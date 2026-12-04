@@ -41,7 +41,8 @@ export default function Masthead() {
         <aside className="ear">
           <div className="label">In this edition</div>
           <p style={{ margin: 0 }}>
-            {live} sections open, {stories} stories, {sectors.length - live} more on the way.
+            {live} sections open, {stories} stories
+            {sectors.length > live ? `, ${sectors.length - live} more on the way` : ""}.
             Every problem printed here comes with its solutions.
           </p>
         </aside>

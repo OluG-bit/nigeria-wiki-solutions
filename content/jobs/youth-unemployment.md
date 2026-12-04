@@ -24,7 +24,7 @@ solutions:
   - title: Make small business cheaper to run
     body: 'Multiple taxes and levies from local, state and federal agencies drain small firms. One harmonised levy per business, collected once, would leave traders and artisans with money to hire.'
   - title: Train for jobs that travel over the internet
-    body: 'Software, design, data and customer support can be sold from Nigeria to the world. The 3 Million Technical Talent programme aims to train young people in these skills [verify]. Training only works if it is tied to real projects and real employers.'
+    body: 'Software, design, data and customer support can be sold from Nigeria to the world. The 3 Million Technical Talent programme aims to train young people in these skills. Training only works if it is tied to real projects and real employers.'
   - title: Process food where it is grown
     body: 'Rice mills, cassava processing, tomato paste and fruit juice plants close to farms create many jobs in rural areas. Each new plant also cuts waste and imports.'
   - title: Lend to the people who hire
@@ -42,15 +42,15 @@ sources:
   - title: 'Federal Ministry of Communications, 3 Million Technical Talent programme'
 ---
 
-In 2023 the National Bureau of Statistics changed how it measures unemployment, in line with international standards. Under the new method, anyone who worked for at least one hour in the past week counts as employed. The headline rate fell to around five percent [verify]. Under the old method, unemployment had been reported at 33.3 percent in late 2020 [verify].
+In 2023 the National Bureau of Statistics changed how it measures unemployment, in line with international standards. Under the new method, anyone who worked for at least one hour in the past week counts as employed. The headline rate fell to around five percent. Under the old method, unemployment had been reported at 33.3 percent in late 2020.
 
 Both numbers are true in their own way. Few Nigerians can afford to do nothing at all, so most find some work. The problem is that much of that work is part time, poorly paid and insecure. A graduate selling recharge cards, a mechanic who gets two jobs a week, a young woman braiding hair on weekends: all count as employed.
 
 ### The size of the wave
 
-Nigeria is one of the youngest countries on earth. The median age is under twenty [verify]. Millions of young people reach working age every year, and the formal economy creates nowhere near enough salaried jobs to absorb them.
+Nigeria is one of the youngest countries on earth. The median age is about eighteen. Millions of young people reach working age every year, and the formal economy creates nowhere near enough salaried jobs to absorb them.
 
-So most go into the informal sector, which by most estimates accounts for the large majority of Nigerian jobs [verify]. Here there is no contract, no pension and no protection when things go wrong.
+So most go into the informal sector, which by most estimates accounts for more than nine in ten Nigerian jobs. Here there is no contract, no pension and no protection when things go wrong.
 
 ### Where the jobs come from
 

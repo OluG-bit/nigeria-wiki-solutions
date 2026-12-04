@@ -21,7 +21,7 @@ solutions:
   - title: Make farms safe to work again
     body: 'Kidnapping and attacks have driven farmers off their land in parts of the North West, North Central and beyond. Less planting means less food and higher prices for everyone. Community protection, agro rangers and quick response to attacks in farming areas are as much a food policy as a security policy.'
   - title: Put an extension worker within reach of every farmer
-    body: 'Nigeria has roughly one government extension worker for every several thousand farmers, far below the one per thousand that the FAO recommends [verify]. More extension workers, backed by radio and phone advice in local languages, can lift yields with better seed, spacing and timing, without buying more land.'
+    body: 'Nigeria has roughly one government extension worker for every several thousand farmers, far below the one per thousand that the FAO recommends. More extension workers, backed by radio and phone advice in local languages, can lift yields with better seed, spacing and timing, without buying more land.'
   - title: Water for a second harvest
     body: 'Most farms depend on rain, so food is plentiful after harvest and scarce before the next one. Small pumps, solar irrigation and river basin schemes allow dry season farming. Fadama farmers in the North already grow two or three crops a year where water is available.'
   - title: Cut the cost of moving food
@@ -45,7 +45,7 @@ sources:
 
 Ask any mother at Bodija Market in Ibadan what has changed in the last few years, and she will show you with her hands. The same paint bucket of garri, the same mudu of beans, now costs far more than it did.
 
-The official numbers agree. Food inflation fell in early 2026, then climbed again, passing 20 percent in July [verify]. Food takes the biggest share of what most Nigerian families spend, so when food prices rise, everything else gets squeezed.
+The official numbers agree. Food inflation fell in early 2026, then climbed again, passing 20 percent in July. Food takes the biggest share of what most Nigerian families spend, so when food prices rise, everything else gets squeezed.
 
 ### Why prices keep climbing
 

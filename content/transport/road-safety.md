@@ -20,11 +20,11 @@ image:
     sourceUrl: 'https://unsplash.com/?utm_source=nigeria_wiki_solutions&utm_medium=referral'
 solutions:
   - title: Make the speed limiter work
-    body: 'The Federal Road Safety Corps has required speed limiting devices in commercial vehicles for years [verify], but enforcement is patchy and many devices are switched off. Checking them at motor parks before every long trip, and holding transport companies responsible for their drivers, would bring speeds down where crashes are deadliest.'
+    body: 'The Federal Road Safety Corps has required speed limiting devices in commercial vehicles since 2016, but enforcement is patchy and many devices are switched off. Checking them at motor parks before every long trip, and holding transport companies responsible for their drivers, would bring speeds down where crashes are deadliest.'
   - title: Fix the black spots first
     body: 'Crashes cluster on the same bends, bridges and broken stretches year after year. Every state knows where they are. Clear signs, road markings, rumble strips, lighting and fixing potholes at these spots cost little compared with the lives they save.'
   - title: Reach the injured within the golden hour
-    body: 'Many crash victims die waiting, not from the crash itself. Ambulance points along major highways, trauma care in general hospitals near them, and a working emergency number (112, or the FRSC on 122) can turn deaths into injuries. The National Emergency Medical Service and Ambulance System was set up for this and needs to be funded and rolled out [verify].'
+    body: 'Many crash victims die waiting, not from the crash itself. Ambulance points along major highways, trauma care in general hospitals near them, and a working emergency number (112, or the FRSC on 122) can turn deaths into injuries. The National Emergency Medical Service and Ambulance System was set up for this and needs to be funded and rolled out.'
   - title: Move heavy loads off the road
     body: 'Fuel tankers and overloaded trucks cause some of the worst crashes and fires. Moving more fuel and freight by rail and pipeline, and strictly enforcing load limits and vehicle checks for the trucks that remain, protects everyone else on the road.'
   - title: Train drivers and let them rest
@@ -45,9 +45,9 @@ sources:
     url: 'https://frsc.gov.ng'
 ---
 
-In 2025 the Federal Road Safety Corps recorded 10,446 road crashes across Nigeria and 5,289 deaths [verify]. Crashes went up from the year before, even as recorded deaths fell slightly.
+In 2025 the Federal Road Safety Corps recorded 10,446 road crashes across Nigeria and 5,289 deaths. Crashes went up from the year before, even as recorded deaths fell slightly.
 
-Those are the deaths that made it into official records. The World Health Organization, which estimates deaths that are never reported, put the true toll many times higher, at about 17 deaths for every 100,000 Nigerians in 2021 [verify]. Many crash victims die later in hospital, or in villages far from any police post, and are never counted.
+Those are the deaths that made it into official records. The World Health Organization, which estimates deaths that are never reported, put the true toll many times higher, at about 17 deaths for every 100,000 Nigerians in 2021. Many crash victims die later in hospital, or in villages far from any police post, and are never counted.
 
 Behind every number is a family that waited at a motor park for someone who did not arrive.
 
