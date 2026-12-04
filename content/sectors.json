@@ -109,10 +109,10 @@
       "slug": "agriculture",
       "name": "Agriculture",
       "order": 6,
-      "status": "soon",
+      "status": "live",
       "kicker": "Farms & Food",
-      "teaser": "Too much of the harvest rots before it reaches market. Storage, roads and prices, coming soon.",
-      "intro": "Our reporters are still in the field. This section opens in a coming edition.",
+      "teaser": "Food rots before market and prices keep climbing. Farmers and traders already know some of the answers.",
+      "intro": "Nigeria feeds itself mostly from small farms. This section follows food from the field to the market to your pot, and looks at what makes it scarce, wasted or dear, and who is already fixing it.",
       "image": {
         "query": "Nigeria farmer harvest",
         "alt": "A woman winnows grain with a woven tray",
