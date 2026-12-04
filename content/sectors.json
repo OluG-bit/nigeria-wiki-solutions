@@ -130,10 +130,10 @@
       "slug": "transport",
       "name": "Transport",
       "order": 7,
-      "status": "soon",
+      "status": "live",
       "kicker": "Roads & Rails",
-      "teaser": "Danfo, okada, keke and the new rail lines. How Nigerians actually get to work.",
-      "intro": "Our reporters are still in the field. This section opens in a coming edition.",
+      "teaser": "Deadly highways and three hour commutes. Both have answers, and some are already running.",
+      "intro": "Danfo, okada, keke, BRT, train and ferry: this section is about how Nigerians move, what it costs them in money, time and lives, and the fixes already working on our roads, rails and waterways.",
       "image": {
         "query": "Lagos traffic bus",
         "alt": "Aerial view of yellow buses and crowds in heavy city traffic",
