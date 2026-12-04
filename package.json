@@ -1,0 +1,31 @@
+{
+  "name": "nigeria-wiki-solutions",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "images": "node scripts/fetch-images.mjs",
+    "prebuild": "node scripts/fetch-images.mjs --quiet-if-no-keys && node scripts/admin-config.mjs",
+    "build": "next build",
+    "start": "npx serve out",
+    "lint": "tsc --noEmit",
+    "deploy": "npm run build && firebase deploy",
+    "predev": "node scripts/admin-config.mjs"
+  },
+  "dependencies": {
+    "firebase": "^13.4.0",
+    "gray-matter": "^4.0.3",
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remark": "^15.0.1",
+    "remark-html": "^16.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.0.2"
+  }
+}

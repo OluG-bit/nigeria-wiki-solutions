@@ -1,0 +1,60 @@
+# Publishes the paper whenever something is saved from /admin (or pushed to main).
+name: Publish the paper
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+# Two quick saves in a row: finish the newest, drop the older one.
+concurrency:
+  group: publish
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      NEXT_PUBLIC_FIREBASE_API_KEY: ${{ secrets.NEXT_PUBLIC_FIREBASE_API_KEY }}
+      NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN: ${{ secrets.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN }}
+      NEXT_PUBLIC_FIREBASE_PROJECT_ID: ${{ secrets.NEXT_PUBLIC_FIREBASE_PROJECT_ID }}
+      NEXT_PUBLIC_FIREBASE_APP_ID: ${{ secrets.NEXT_PUBLIC_FIREBASE_APP_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # New stories with photo search words get their Unsplash photo and credit here.
+      - name: Fetch new photos
+        run: node scripts/fetch-images.mjs --quiet-if-no-keys
+
+      - name: Save new photos back to the repository
+        run: |
+          if [ -n "$(git status --porcelain content public/images)" ]; then
+            git config user.name "paper-bot"
+            git config user.email "paper-bot@users.noreply.github.com"
+            git add content public/images
+            git commit -m "Add photos and credits [skip ci]"
+            git push
+          fi
+
+      - name: Build
+        run: npm run build
+
+      - name: Deploy to Firebase Hosting
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_NIGERIA_WIKI_SOLUTIONS }}
+          projectId: nigeria-wiki-solutions
+          channelId: live

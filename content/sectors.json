@@ -1,0 +1,172 @@
+{
+  "sectors": [
+    {
+      "slug": "power",
+      "name": "Power",
+      "order": 1,
+      "status": "live",
+      "kicker": "Light & Energy",
+      "teaser": "Why the grid keeps failing, and what streets, states and households are already doing about it.",
+      "intro": "Every Nigerian knows the sound of a neighbour's generator coming on. This section looks at why light is so scarce in a country with gas under its feet, and at the fixes that are already working somewhere in Nigeria today.",
+      "image": {
+        "query": "Nigeria power lines electricity",
+        "alt": "Aerial view of a town road beside a gated compound",
+        "src": "/images/power-sector.jpg",
+        "photoId": "unsplash-ezlxN-Cqleg",
+        "credit": {
+          "name": "Batto Creative",
+          "url": "https://unsplash.com/@battocreative?utm_source=nigeria_wiki_solutions&utm_medium=referral",
+          "source": "Unsplash",
+          "sourceUrl": "https://unsplash.com/?utm_source=nigeria_wiki_solutions&utm_medium=referral"
+        }
+      }
+    },
+    {
+      "slug": "education",
+      "name": "Education",
+      "order": 2,
+      "status": "live",
+      "kicker": "Schools & Learning",
+      "teaser": "Millions of children are out of class, and many inside class are not learning. Both can change.",
+      "intro": "A classroom is the cheapest factory a country can build. Here we look at the children who never get there, the ones who sit through school without learning to read, and what teachers, parents and states have done that actually moved the numbers.",
+      "image": {
+        "query": "Nigeria school children classroom",
+        "alt": "Secondary school pupils raise their hands in a packed classroom",
+        "src": "/images/education-sector.jpg",
+        "photoId": "unsplash-M-4lFg1Xfag",
+        "credit": {
+          "name": "Emmanuel Ikwuegbu",
+          "url": "https://unsplash.com/@emmages?utm_source=nigeria_wiki_solutions&utm_medium=referral",
+          "source": "Unsplash",
+          "sourceUrl": "https://unsplash.com/?utm_source=nigeria_wiki_solutions&utm_medium=referral"
+        }
+      }
+    },
+    {
+      "slug": "jobs",
+      "name": "Jobs",
+      "order": 3,
+      "status": "live",
+      "kicker": "Work & Enterprise",
+      "teaser": "Young people are ready to work. The question is where the work will come from.",
+      "intro": "Half of Nigeria is young, and every year millions more join the hunt for work. This section looks at why so many end up underemployed, and at the apprenticeships, workshops and small firms that are quietly creating jobs.",
+      "image": {
+        "query": "Nigeria market traders work",
+        "alt": "Bowls of grain and beans for sale along an open market lane",
+        "src": "/images/jobs-sector.jpg",
+        "photoId": "unsplash-tLZU4kcF058",
+        "credit": {
+          "name": "sheyi owolabi",
+          "url": "https://unsplash.com/@sheystics?utm_source=nigeria_wiki_solutions&utm_medium=referral",
+          "source": "Unsplash",
+          "sourceUrl": "https://unsplash.com/?utm_source=nigeria_wiki_solutions&utm_medium=referral"
+        }
+      }
+    },
+    {
+      "slug": "health",
+      "name": "Health",
+      "order": 4,
+      "status": "live",
+      "kicker": "Clinics & Care",
+      "teaser": "Clinics with no nurse, mothers lost in childbirth. Both can be fixed, and some states are proving it.",
+      "intro": "Most Nigerians meet the health system at a small clinic, a chemist's shop or a labour ward. This section looks at where that first meeting goes wrong, and at the midwives, drivers, committees and states already putting it right.",
+      "image": {
+        "query": "Nigeria hospital clinic",
+        "alt": "A health worker checks a man's blood pressure",
+        "src": "/images/health-sector.jpg",
+        "photoId": "unsplash-aSur4FAk3dg",
+        "credit": {
+          "name": "Ninthgrid",
+          "url": "https://unsplash.com/@ninthgrid_?utm_source=nigeria_wiki_solutions&utm_medium=referral",
+          "source": "Unsplash",
+          "sourceUrl": "https://unsplash.com/?utm_source=nigeria_wiki_solutions&utm_medium=referral"
+        }
+      }
+    },
+    {
+      "slug": "security",
+      "name": "Security",
+      "order": 5,
+      "status": "soon",
+      "kicker": "Safety & Justice",
+      "teaser": "What keeps a village safe when help is hours away? Stories from places that found an answer.",
+      "intro": "Our reporters are still in the field. This section opens in a coming edition.",
+      "image": {
+        "query": "Nigeria village community",
+        "alt": "Young girls in bright dresses kneel together on sandy ground",
+        "src": "/images/security-sector.jpg",
+        "photoId": "unsplash-AdX3zAKr_jI",
+        "credit": {
+          "name": "E. Diop",
+          "url": "https://unsplash.com/@ediop?utm_source=nigeria_wiki_solutions&utm_medium=referral",
+          "source": "Unsplash",
+          "sourceUrl": "https://unsplash.com/?utm_source=nigeria_wiki_solutions&utm_medium=referral"
+        }
+      }
+    },
+    {
+      "slug": "agriculture",
+      "name": "Agriculture",
+      "order": 6,
+      "status": "soon",
+      "kicker": "Farms & Food",
+      "teaser": "Too much of the harvest rots before it reaches market. Storage, roads and prices, coming soon.",
+      "intro": "Our reporters are still in the field. This section opens in a coming edition.",
+      "image": {
+        "query": "Nigeria farmer harvest",
+        "alt": "A woman winnows grain with a woven tray",
+        "src": "/images/agriculture-sector.jpg",
+        "photoId": "unsplash-gB5qrP0eY50",
+        "credit": {
+          "name": "Stephen Olatunde",
+          "url": "https://unsplash.com/@targetfotografi?utm_source=nigeria_wiki_solutions&utm_medium=referral",
+          "source": "Unsplash",
+          "sourceUrl": "https://unsplash.com/?utm_source=nigeria_wiki_solutions&utm_medium=referral"
+        }
+      }
+    },
+    {
+      "slug": "transport",
+      "name": "Transport",
+      "order": 7,
+      "status": "soon",
+      "kicker": "Roads & Rails",
+      "teaser": "Danfo, okada, keke and the new rail lines. How Nigerians actually get to work.",
+      "intro": "Our reporters are still in the field. This section opens in a coming edition.",
+      "image": {
+        "query": "Lagos traffic bus",
+        "alt": "Aerial view of yellow buses and crowds in heavy city traffic",
+        "src": "/images/transport-sector.jpg",
+        "photoId": "unsplash-cFT_Xq4XyA0",
+        "credit": {
+          "name": "Opeyemi Adisa",
+          "url": "https://unsplash.com/@niceyem?utm_source=nigeria_wiki_solutions&utm_medium=referral",
+          "source": "Unsplash",
+          "sourceUrl": "https://unsplash.com/?utm_source=nigeria_wiki_solutions&utm_medium=referral"
+        }
+      }
+    },
+    {
+      "slug": "technology",
+      "name": "Technology",
+      "order": 8,
+      "status": "soon",
+      "kicker": "Tech & Innovation",
+      "teaser": "Lagos builds apps for the world. Can it build them for the farmer in Kebbi too?",
+      "intro": "Our reporters are still in the field. This section opens in a coming edition.",
+      "image": {
+        "query": "Lagos tech hub laptop",
+        "alt": "Two people look at a laptop screen together",
+        "photoId": "unsplash-o2TQWOb3Lk4",
+        "credit": {
+          "name": "Ninthgrid",
+          "url": "https://unsplash.com/@ninthgrid_?utm_source=nigeria_wiki_solutions&utm_medium=referral",
+          "source": "Unsplash",
+          "sourceUrl": "https://unsplash.com/?utm_source=nigeria_wiki_solutions&utm_medium=referral"
+        },
+        "src": "/images/technology-sector.jpg"
+      }
+    }
+  ]
+}
