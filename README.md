@@ -28,14 +28,40 @@ Without Firebase keys the newsletter form politely says sign-up is not switched 
 | `npm run lint`     | Type-check the project                                          |
 | `npm run deploy`   | Build and deploy to Firebase Hosting                            |
 
+## Editing from /admin (no code)
+
+Go to `https://nigeria-wiki-solutions.web.app/admin/` and choose **Sign In Using Access Token**.
+The side panel lists:
+
+- **Paper settings**: name, tagline, issue number, lead story, quote of the day, classifieds
+- **Sections**: add a section, rename one, or switch it between Coming soon and Live
+- **Power stories, Education stories, ...**: one list per section; add, edit or delete stories
+
+Press **Save** and the change is committed to GitHub. The `Publish the paper` workflow
+(`.github/workflows/publish.yml`) then fetches any new Unsplash photos, builds the site and
+deploys it. It is live about two minutes later. A new section gets its own stories menu after
+that first publish.
+
+**Access token:** on GitHub go to Settings > Developer settings > Personal access tokens >
+Fine-grained tokens > Generate new token. Give it access to this repository only, with
+**Contents: Read and write**. Paste it into the admin sign-in. Treat it like a password.
+
+**On this computer:** run `npm run dev`, open `http://localhost:3000/admin/` in Chrome or Edge,
+and choose **Work with Local Repository** to edit the files directly. Then commit and push.
+
+**GitHub secrets the workflow needs** (repository Settings > Secrets and variables > Actions):
+`FIREBASE_SERVICE_ACCOUNT_NIGERIA_WIKI_SOLUTIONS` (created by `npx firebase init hosting:github`),
+`UNSPLASH_ACCESS_KEY`, and the four `NEXT_PUBLIC_FIREBASE_*` values from `.env.local`.
+
 ## Project layout
 
 ```
-site.config.ts          Paper name, tagline, issue number, home city, lead story
+content/settings.json   Paper name, tagline, issue number, home city, lead story
+content/sectors.json    The sections, their order, status (live or soon) and photos
 content/
   quotes.json           Quote of the day (rotates daily)
   classifieds.json      Classifieds strip on the front page
-  <sector>/_sector.md   One folder per sector, with its settings
+  <sector>/              One folder of stories per section
   <sector>/<topic>.md   One file per problem topic
 app/                    Pages (front, sector, topic, about, archive, search)
 components/             Small presentational pieces
@@ -46,30 +72,30 @@ public/images/          Downloaded photos (committed, served statically)
 
 ### Changing the paper's name
 
-Edit `name` in `site.config.ts`. The nameplate, folio, footer and page titles all read it.
-`leadStory` in the same file picks the story that leads the front page (as `sector/topic`).
-Raise `issue` with each new edition.
+Easiest from **/admin > Paper settings**. By hand, edit `content/settings.json`: `name` feeds
+the nameplate, folio, footer and page titles, `leadStory` picks the story that leads the front
+page (as `section/story`), and `issue` should go up by one with each new edition.
 
-## Adding a sector
+## Adding a section
 
-Create a folder in `content/` with a `_sector.md` file:
+Easiest from **/admin > Sections**. By hand, add an entry to `content/sectors.json`:
 
-```markdown
----
-name: Health
-order: 4              # position in the nav and on the front page
-status: live          # "live" or "soon" (soon shows a Coming Soon stamp)
-kicker: Clinics & Care
-teaser: One line shown on the front page.
-intro: A short paragraph shown at the top of the sector page.
-image:
-  query: Nigeria hospital clinic      # what to search for on Unsplash/Pexels
-  alt: A small health clinic building
----
+```json
+{
+  "slug": "health",
+  "name": "Health",
+  "order": 4,
+  "status": "live",
+  "kicker": "Clinics & Care",
+  "teaser": "One line shown on the front page.",
+  "intro": "A short paragraph shown at the top of the section page.",
+  "image": { "query": "Nigeria hospital clinic", "alt": "A small health clinic building" }
+}
 ```
 
-To launch one of the "coming soon" sectors, change `status: soon` to `status: live` and add
-topic files. The URL is the folder name, e.g. `/health/`.
+`order` is the position in the menu and on the front page. `status` is `live`, or `soon` for a
+Coming Soon stamp. Stories go in `content/<slug>/` and the address is `/<slug>/`.
+To launch a Coming Soon section, set its status to `live` and add stories.
 
 Watch out for colons in YAML. A value such as `teaser: Roads: how we move` breaks the file.
 Use a full stop instead, or wrap the value in quotes.
