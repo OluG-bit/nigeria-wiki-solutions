@@ -50,8 +50,9 @@ Fine-grained tokens > Generate new token. Give it access to this repository only
 and choose **Work with Local Repository** to edit the files directly. Then commit and push.
 
 **GitHub secrets the workflow needs** (repository Settings > Secrets and variables > Actions):
-`FIREBASE_SERVICE_ACCOUNT_NIGERIA_WIKI_SOLUTIONS` (created by `npx firebase init hosting:github`),
-`UNSPLASH_ACCESS_KEY`, and the four `NEXT_PUBLIC_FIREBASE_*` values from `.env.local`.
+`FIREBASE_SERVICE_ACCOUNT_NIGERIA_WIKI_SOLUTIONS` (created by `npx firebase init hosting:github`)
+and `UNSPLASH_ACCESS_KEY` (so new stories get photos). The Firebase web settings are public and
+live in `.env.production`, so they need no secret.
 
 ## Project layout
 
