@@ -28,18 +28,36 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Re-running an old run would rebuild an old edition and roll the live site back.
+      # Only carry on if this run is for the newest version of main.
+      - name: Only publish the newest version
+        id: fresh
+        run: |
+          git fetch --depth=1 origin main
+          newest="$(git rev-parse FETCH_HEAD)"
+          if [ "$newest" = "$GITHUB_SHA" ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Skipped: this run is for an older version ($GITHUB_SHA). The newest is $newest, so the live site was left alone."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-node@v4
+        if: steps.fresh.outputs.ok == 'true'
         with:
           node-version: 22
           cache: npm
 
       - run: npm ci
+        if: steps.fresh.outputs.ok == 'true'
 
       # New stories with photo search words get their Unsplash photo and credit here.
       - name: Fetch new photos
+        if: steps.fresh.outputs.ok == 'true'
         run: node scripts/fetch-images.mjs --quiet-if-no-keys
 
       - name: Save new photos back to the repository
+        if: steps.fresh.outputs.ok == 'true'
         run: |
           if [ -n "$(git status --porcelain content public/images)" ]; then
             git config user.name "paper-bot"
@@ -50,9 +68,11 @@ jobs:
           fi
 
       - name: Build
+        if: steps.fresh.outputs.ok == 'true'
         run: npm run build
 
       - name: Deploy to Firebase Hosting
+        if: steps.fresh.outputs.ok == 'true'
         uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
