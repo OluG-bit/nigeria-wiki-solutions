@@ -1,10 +1,14 @@
-# Publishes the paper whenever something is saved from /admin (or pushed to main).
+# Publishes the paper whenever something is saved from /admin (or pushed to main),
+# and every night so the masthead date and quote of the day stay current.
 name: Publish the paper
 
 on:
   push:
     branches: [main]
   workflow_dispatch: {}
+  schedule:
+    # 23:05 UTC = 00:05 in Lagos (WAT, UTC+1). GitHub may start scheduled runs a few minutes late.
+    - cron: "5 23 * * *"
 
 # Two quick saves in a row: finish the newest, drop the older one.
 concurrency:

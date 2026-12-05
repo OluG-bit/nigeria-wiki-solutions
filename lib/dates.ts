@@ -11,7 +11,10 @@ export function shortDate(iso: string) {
   return `${MONTHS_SHORT[m - 1]} ${d}`;
 }
 
+// Day of the year in Lagos time (UTC+1, no daylight saving), so the quote of the day
+// changes at the same midnight as the masthead date.
 export function dayOfYear(d: Date) {
-  const start = Date.UTC(d.getUTCFullYear(), 0, 0);
-  return Math.floor((d.getTime() - start) / 86_400_000);
+  const lagos = new Date(d.getTime() + 60 * 60 * 1000);
+  const start = Date.UTC(lagos.getUTCFullYear(), 0, 0);
+  return Math.floor((lagos.getTime() - start) / 86_400_000);
 }
